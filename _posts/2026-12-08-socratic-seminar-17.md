@@ -40,7 +40,7 @@ Chain Weather Report
 - [Prueba STARK del conjunto UTXO al bloque 972.500, con circuitos verificados en Lean](https://delvingbitcoin.org/t/a-stark-proof-of-bitcoins-utxo-set-at-block-972-500-with-circuits-proven-in-lean).
 - [Mediciones de una caída en la reconstrucción de bloques compactos entre septiembre y octubre](https://bnoc.xyz/t/compact-block-reconstruction-degradation-between-september-october-2026).
 - [Lightning: diversidad de implementaciones, alcance de la red y ritmo de actualizaciones](https://bnoc.xyz/t/lightning-network-observations-client-diversity-upgrade-dynamics/208).
-- [Algoritmo determinista de tiempo subexponencial para el problema del logaritmo discreto](https://eprint.iacr.org/2026/3020): el resultado condicional que afirma el preprint no demuestra recuperación práctica de claves en secp256k1.
+- [Algoritmo determinista de tiempo subexponencial para el problema del logaritmo discreto](https://eprint.iacr.org/2026/3020).
 
 ## Desarrollo
 
