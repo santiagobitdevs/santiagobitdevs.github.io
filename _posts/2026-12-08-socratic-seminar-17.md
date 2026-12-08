@@ -24,6 +24,7 @@ Chain Weather Report
 
 ## Propuestas y discusiones
 
+- [Diseño para una actualización criptográfica de Bitcoin: P2MR + SHRINCS + P-521 con Tripwire](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338).
 - [BIP 332: Stale Tip Relay (borrador)](https://bips.dev/332/) y [discusión sobre cabeceras vs. bloques completos](https://bitcoinops.org/en/newsletters/2026/11/20/#continued-discussion-of-stale-tip-relay).
 - [Tapleaf `0xc2`: propuesta Great Script Restoration](https://groups.google.com/g/bitcoindev/c/wTUXHpzpV60).
 - [¿Taproot o SegWit como dirección de recepción por defecto si algunos servicios aún rechazan `bc1p`?](https://delvingbitcoin.org/t/should-wallets-default-to-taproot-or-segwit-receive-addresses-while-some-services-still-reject-bc1p).
@@ -41,6 +42,7 @@ Chain Weather Report
 - [Mediciones de una caída en la reconstrucción de bloques compactos entre septiembre y octubre](https://bnoc.xyz/t/compact-block-reconstruction-degradation-between-september-october-2026).
 - [Lightning: diversidad de implementaciones, alcance de la red y ritmo de actualizaciones](https://bnoc.xyz/t/lightning-network-observations-client-diversity-upgrade-dynamics/208).
 - [Algoritmo determinista de tiempo subexponencial para el problema del logaritmo discreto](https://eprint.iacr.org/2026/3020).
+- [Anthropic: algoritmos cuánticos "galácticos" contra retículos modulares (ML-KEM/ML-DSA)](https://cirg.org/statements/1/) ([Trail of Bits](https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/), [IBM Research](https://research.ibm.com/blog/anthropic-pqc-security)).
 
 ## Desarrollo
 
@@ -50,6 +52,7 @@ Chain Weather Report
 
 ## Seguridad
 
+- [Chrome dejará de confiar en CAs con claves P-256 desde el 15 de marzo de 2027](https://blog.google/security/keeping-https-connections-safe-in-chrome/) ([Chrome Root Program](https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o), [Mozilla](https://blog.mozilla.org/en/mozilla/post-quantum-transition/)).
 - [Incidente de Binance del 29 de octubre: análisis de Chainalysis](https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/).
 
 ## Misceláneo
